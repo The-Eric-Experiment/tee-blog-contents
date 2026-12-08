@@ -44,6 +44,7 @@ export function convertToHtml(
   const converter = new Converter({
     extensions: EXTENSIONS,
     filePath,
+    strikethrough: true,
     ...opts,
   });
   let output = converter.makeHtml(input);

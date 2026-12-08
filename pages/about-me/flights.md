@@ -23,23 +23,23 @@ Initially I just had origin and destination in an excel spreadsheet, but I decid
     <tr>
         <td bgcolor="#777777">
             <font size="-1"><b>Total Flights<sup><a href="#footnote-1">1</a></sup>:</b></font><br />
-            <font size="+2">78</font>
+            <font size="+2">82</font>
         </td>
         <td bgcolor="#777777">
             <font size="-1"><b>Total Individual Aircrafts<sup><a href="#footnote-2">2</a></sup>:</b></font><br />
-            <font size="+2">61</font>
+            <font size="+2">68</font>
         </td>
         <td bgcolor="#777777">
             <font size="-1"><b>Unknown Airframes<sup><a href="#footnote-3">3</a></sup>:</b></font><br />
-            <font size="+2">6</font>
+            <font size="+2">1</font>
         </td>
         <td bgcolor="#777777">
             <font size="-1"><b>Total Flight Time<sup><a href="#footnote-4">4</a></sup>:</b></font><br />
-            <font size="+2">15d 0h 15m</font>
+            <font size="+2">16d 0h 22m</font>
         </td>
         <td bgcolor="#777777">
             <font size="-1"><b>Individual Airlines:</b></font><br />
-            <font size="+2">15</font>
+            <font size="+2">17</font>
         </td>
     </tr>
 </table>
@@ -50,6 +50,202 @@ Initially I just had origin and destination in an excel spreadsheet, but I decid
 
 ## Flights
 
+
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Cathay Pacific</td>
+    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />CX161</td>
+    <td bgcolor="#777777">Hong Kong (HKG) <img src="/contents/public/arrow.gif" alt="to"> Sydney (SYD)</td>
+    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />25 Nov 2026</td>
+    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />8h 32m</td>
+  </tr>
+</table>
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Aircraft:</b></font><br />(B-LRU) Airbus A350-900
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Engines:</b></font><br />2x RR
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Status:</b></font><br />Active
+    </td>
+  </tr>
+</table>
+
+Airbus A350-900, MSN 148, test registration F-WZGT. Built at Toulouse (TLS) and
+delivered to Cathay Pacific in October 2017.
+
+[gallery]
+
+title: (B-LRU) Airbus A350-900
+
+- [Hong Kong Chek Lap Kok (HKG / VHHH), 9 Oct 2026, Copyright Junyan Chen, www.planespotters.net](/contents/pages/about-me/flights/airframes/B-LRU/B-LRU-09-Oct-2026.jpg)
+
+[/gallery]
+
+
+
+### Field notes
+
+&lt;!-- 2026-11-25 | Hong Kong (HKG) -&gt; Sydney (SYD) | CX161 | B-LRU | Cathay Pacific | Airbus A350-900 --&gt;
+&lt;!-- Notes for this flight go here. See README.md, &#34;How to add a flight&#34;. --&gt;
+
+&lt;!-- flight-scaffold:start --&gt;
+&lt;!-- No photos in this folder yet. Put images next to this file and run the scaffold again. --&gt;
+&lt;!-- flight-scaffold:end --&gt;
+
+<br />
+<hr />
+<br />
+
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Hong Kong Express</td>
+    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />UO639</td>
+    <td bgcolor="#777777">Fukuoka (FUK) <img src="/contents/public/arrow.gif" alt="to"> Hong Kong (HKG)</td>
+    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />24 Nov 2026</td>
+    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />3h 36m</td>
+  </tr>
+</table>
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Aircraft:</b></font><br />(B-LEE) Airbus A321-200
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Engines:</b></font><br />2x IAE
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Status:</b></font><br />Active
+    </td>
+  </tr>
+</table>
+
+Airbus A321-200, MSN 7821, test registration D-AVXD. Built at Hamburg (XFW) and
+in service with Hong Kong Express since August 2017.
+
+[gallery]
+
+title: (B-LEE) Airbus A321-200
+
+- [Hong Kong Chek Lap Kok (HKG / VHHH), 11 Jul 2026, Copyright 77W_ZGSZ, www.planespotters.net](/contents/pages/about-me/flights/airframes/B-LEE/B-LEE-11-Jul-2026.jpg)
+
+[/gallery]
+
+
+
+### Field notes
+
+&lt;!-- 2026-11-24 | Fukuoka (FUK) -&gt; Hong Kong (HKG) | UO639 | B-LEE | HK Express | Airbus A321 --&gt;
+&lt;!-- Notes for this flight go here. See README.md, &#34;How to add a flight&#34;. --&gt;
+
+&lt;!-- flight-scaffold:start --&gt;
+&lt;!-- No photos in this folder yet. Put images next to this file and run the scaffold again. --&gt;
+&lt;!-- flight-scaffold:end --&gt;
+
+<br />
+<hr />
+<br />
+
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Hong Kong Express</td>
+    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />UO638</td>
+    <td bgcolor="#777777">Hong Kong (HKG) <img src="/contents/public/arrow.gif" alt="to"> Fukuoka (FUK)</td>
+    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />9 Nov 2026</td>
+    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />2h 59m</td>
+  </tr>
+</table>
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Aircraft:</b></font><br />(B-LEK) Airbus A321-200
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Engines:</b></font><br />2x IAE
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Status:</b></font><br />Active
+    </td>
+  </tr>
+</table>
+
+Airbus A321-200, MSN 8347, test registration D-AYAU. Built at Hamburg (XFW) and
+in service with Hong Kong Express since July 2018.
+
+[gallery]
+
+title: (B-LEK) Airbus A321-200
+
+- [Fukuoka (FUK / RJFF), 8 Jan 2026, Copyright Jason Kwan, www.planespotters.net](/contents/pages/about-me/flights/airframes/B-LEK/B-LEK-08-Jan-2026.jpg)
+
+[/gallery]
+
+
+
+### Field notes
+
+&lt;!-- 2026-11-09 | Hong Kong (HKG) -&gt; Fukuoka (FUK) | UO638 | B-LEK | HK Express | Airbus A321 --&gt;
+&lt;!-- Notes for this flight go here. See README.md, &#34;How to add a flight&#34;. --&gt;
+
+&lt;!-- flight-scaffold:start --&gt;
+&lt;!-- No photos in this folder yet. Put images next to this file and run the scaffold again. --&gt;
+&lt;!-- flight-scaffold:end --&gt;
+
+<br />
+<hr />
+<br />
+
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Cathay Pacific</td>
+    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />CX138</td>
+    <td bgcolor="#777777">Sydney (SYD) <img src="/contents/public/arrow.gif" alt="to"> Hong Kong (HKG)</td>
+    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />2 Nov 2026</td>
+    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />9h</td>
+  </tr>
+</table>
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Aircraft:</b></font><br />(B-HNR) Boeing 777-300ER
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Engines:</b></font><br />2x GE
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Status:</b></font><br />Parked
+    </td>
+  </tr>
+</table>
+
+Boeing 777-300ER, MSN 60724, line number 1333, test registration N5017Q. Built at
+Everett (PAE) and delivered to Cathay Pacific in September 2015.
+
+[gallery]
+
+title: (B-HNR) Boeing 777-300ER
+
+- [Hong Kong Chek Lap Kok (HKG / VHHH), 11 Jul 2026, Copyright Allinone.ZHOU, www.planespotters.net](/contents/pages/about-me/flights/airframes/B-HNR/B-HNR-11-Jul-2026.jpg)
+
+[/gallery]
+
+
+
+### Field notes
+
+&lt;!-- 2026-11-02 | Sydney (SYD) -&gt; Hong Kong (HKG) | CX138 | B-HNR | Cathay Pacific | Boeing 777-300ER --&gt;
+&lt;!-- Notes for this flight go here. See README.md, &#34;How to add a flight&#34;. --&gt;
+
+&lt;!-- flight-scaffold:start --&gt;
+&lt;!-- No photos in this folder yet. Put images next to this file and run the scaffold again. --&gt;
+&lt;!-- flight-scaffold:end --&gt;
+
+<br />
+<hr />
+<br />
 
 <table border="0" cellpadding="4" cellspacing="2" width="700">
   <tr>
@@ -305,179 +501,6 @@ title: (VH-VKH) Boeing 787-8 Dreamliner
 [/gallery]
 
 
-
-<br />
-<hr />
-<br />
-
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Jetstar Japan</td>
-    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />GK336</td>
-    <td bgcolor="#777777">Naha (OKA) <img src="/contents/public/arrow.gif" alt="to"> Tokyo (NRT)</td>
-    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />30 Jun 2024</td>
-    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />2h 31m</td>
-  </tr>
-</table>
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Aircraft:</b></font><br />(JA27LR) Airbus A321-251NX
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Engines:</b></font><br />2x CFMI LEAP-1A32
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Status:</b></font><br />Active
-    </td>
-  </tr>
-</table>
-
-[gallery]
-
-title: (JA27LR) Airbus A321-251NX
-
-- [Tokyo Narita (NRT / RJAA), 19 Jun 2024, Copyright RK, www.planespotters.net](/contents/pages/about-me/flights/airframes/JA27LR/JA27LR-19-Jun-2024.jpg)
-
-[/gallery]
-
-
-
-<br />
-<hr />
-<br />
-
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Jetstar Japan</td>
-    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />GK335</td>
-    <td bgcolor="#777777">Tokyo (NRT) <img src="/contents/public/arrow.gif" alt="to"> Naha (OKA)</td>
-    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />27 Jun 2024</td>
-    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />3h 8m</td>
-  </tr>
-</table>
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Aircraft:</b></font><br />(JA26LR) Airbus A321-251NX
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Engines:</b></font><br />2x CFMI LEAP-1A32
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Status:</b></font><br />Active
-    </td>
-  </tr>
-</table>
-
-[gallery]
-
-title: (JA26LR) Airbus A321-251NX
-
-- [Tokyo Narita (NRT / RJAA), 19 Jun 2024, Copyright RK, www.planespotters.net](/contents/pages/about-me/flights/airframes/JA26LR/JA26LR-19-Jun-2024.jpg)
-
-[/gallery]
-
-
-
-<br />
-<hr />
-<br />
-
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Jetstar Airways</td>
-    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />JQ9</td>
-    <td bgcolor="#777777">Brisbane (BNE) <img src="/contents/public/arrow.gif" alt="to"> Tokyo (NRT)</td>
-    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />1 Jun 2024</td>
-    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />8h 41m</td>
-  </tr>
-</table>
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Aircraft:</b></font><br />(VH-VKE) Boeing 787-8 Dreamliner
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Engines:</b></font><br />2x GEnx-1B64
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Status:</b></font><br />Active
-    </td>
-  </tr>
-</table>
-
-[gallery]
-
-title: (VH-VKE) Boeing 787-8 Dreamliner
-
-- [Sydney Kingsford Smith (SYD / YSSY), 22 Aug 2024, Copyright PAIYUAN_PENG_1997, www.planespotters.net](/contents/pages/about-me/flights/airframes/VH-VKE/VH-VKE-22-Aug-2024.jpg)
-
-[/gallery]
-
-
-
-### Field notes
-
-[gallery]
-
-title: Trip to Japan (JQ9, 01 Jun 2024)
-
-- [](/contents/pages/about-me/flights/2024-06-01_BNE_NRT_JQ9/image1.jpg)
-- [](/contents/pages/about-me/flights/2024-06-01_BNE_NRT_JQ9/image2.jpg)
-- [](/contents/pages/about-me/flights/2024-06-01_BNE_NRT_JQ9/image3.jpg)
-
-[/gallery]
-
-I think these images have a filter or something.
-
-<br />
-<hr />
-<br />
-
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Jetstar Airways</td>
-    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />JQ810</td>
-    <td bgcolor="#777777">Sydney (SYD) <img src="/contents/public/arrow.gif" alt="to"> Brisbane (BNE)</td>
-    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />1 Jun 2024</td>
-    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />1h 28m</td>
-  </tr>
-</table>
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Aircraft:</b></font><br />(VH-VWN) Airbus A321-231(WL)
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Engines:</b></font><br />2x IAE V2533-A5
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Status:</b></font><br />Active
-    </td>
-  </tr>
-</table>
-
-[gallery]
-
-title: (VH-VWN) Airbus A321-231(WL)
-
-- [Adelaide International (WL), 11 Mar 2018, Copyright Andrew Lesty, www.planespotters.net](/contents/pages/about-me/flights/airframes/VH-VWN/VH-VWN-11-Mar-2018.jpg)
-- [Sydney Kingsford Smith (WL), 10 Jul 2024, Copyright Finn McGuire, www.planespotters.net](/contents/pages/about-me/flights/airframes/VH-VWN/VH-VWN-10-Jul-2024.jpg)
-
-[/gallery]
-
-
-
-### Field notes
-
-[gallery]
-
-title: Trip to Japan (JQ810, 01 Jun 2024)
-
-- [](/contents/pages/about-me/flights/2024-06-01_SYD_BNE_JQ810/image1.jpg)
-
-[/gallery]
 
 <br />
 <hr />

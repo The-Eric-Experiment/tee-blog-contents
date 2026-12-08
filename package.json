@@ -10,7 +10,8 @@
     "build": "yarn typecheck && node ./processor/index.ts",
     "menu": "yarn typecheck && node ./processor/menu.ts",
     "np": "yarn typecheck && node ./creator/creator.ts",
-    "flights": "yarn typecheck && node ./processor/pages/flights.ts"
+    "flights": "yarn typecheck && node ./processor/pages/flights.ts",
+    "flights:scaffold": "yarn typecheck && node ./processor/pages/flights-scaffold.ts"
   },
   "dependencies": {
     "@napi-rs/canvas": "^1.0.2",

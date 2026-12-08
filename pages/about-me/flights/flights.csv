@@ -1,9 +1,9 @@
 From,To,Date,Airline,Flight Number,Tail Number,Aircraft Type,Scheduled Departure,Actual Departure,Scheduled Arrival,Actual Arrival,Departure Delay,Arrival Delay,Flight Duration,Terminal From,Gate From,Terminal To,Gate To,Baggage,Status
-Rio de Janeiro (GIG),London (LHR),2015-05-03,British Airways,BA248,-,Boeing 777,21:55,21:53,13:10,12:43,On time,On time,10h 50m,1,K,5,-,-,Arrived
-London (LHR),Singapore (SIN),2015-05-09,British Airways,BA15,-,Boeing 777,21:35,21:29,17:40,17:27,On time,On time,12h 58m,5,-,1,-,19,Arrived
-Singapore (SIN),Sydney (SYD),2015-05-09,British Airways,BA15,-,Boeing 777,7:20PM,7:48PM,5:05 AM,5:08 AM,28 mins,3 mins,7h 20m,1,C11,1,-,-,Arrived
-Sydney (SYD),Brisbane (BNE),2015-09-03,TigerAir Australia,TT372,-,Airbus A320,2:50PM,-,4:20PM,4:10PM,-,On time,1h 30m,2,-,D,-,-,Arrived
-Brisbane (BNE),Sydney (SYD),2015-09-07,TigerAir Australia,TT389,-,Airbus A320,8:05PM,-,9:40PM,-,-,-,1h 35m,D,-,2,-,-,Unknown
+Rio de Janeiro (GIG),London (LHR),2015-05-03,British Airways,BA248,G-STBE,Boeing 777-300ER,21:55,21:53,13:10,12:43,On time,On time,10h 50m,1,K,5,-,-,Arrived
+London (LHR),Singapore (SIN),2015-05-09,British Airways,BA15,G-STBI,Boeing 777,21:35,21:29,17:40,17:27,On time,On time,12h 58m,5,-,1,-,19,Arrived
+Singapore (SIN),Sydney (SYD),2015-05-09,British Airways,BA15,G-STBI,Boeing 777,7:20PM,7:48PM,5:05 AM,5:08 AM,28 mins,3 mins,7h 20m,1,C11,1,-,-,Arrived
+Sydney (SYD),Brisbane (BNE),2015-09-03,TigerAir Australia,TT372,VH-VNJ,Airbus A320-232,2:50PM,-,4:20PM,4:10PM,-,On time,1h 30m,2,-,D,-,-,Arrived
+Brisbane (BNE),Sydney (SYD),2015-09-07,TigerAir Australia,TT389,VH‑VNO,Airbus A320,8:05PM,-,9:40PM,-,-,-,1h 35m,D,-,2,-,-,Unknown
 Sydney (SYD),Singapore (SIN),2015-09-22,British Airways,BA16,G-STBI,Boeing 777,15:30,15:36,21:45,22:01,6 mins,16 mins,8h 25m,1,-,1,-,17,Arrived
 Singapore (SIN),London (LHR),2015-09-22,British Airways,BA16,G-STBI,Boeing 777,11:15PM,11:22PM,5:30 AM,5:21 AM,7 mins,On time,12h 59m,1,C25,5,-,3,Arrived
 London (LHR),Rio de Janeiro (GIG),2015-09-23,British Airways,BA249,G-YMMO,Boeing 777,12:20PM,12:20PM,8:00PM,8:02PM,On time,2 mins,11h 42m,5,B33,1,K,-,Arrived
@@ -77,3 +77,7 @@ Sydney (SYD),Gold Coast (OOL),2025-08-15,Jetstar Airways,JQ420,VH-XSJ,Airbus A32
 Gold Coast (OOL),Sydney (SYD),2025-08-17,Jetstar Airways,JQ405,VH-VQL,Airbus A320,9:15 AM,9:09 AM,10:45 AM,10:35 AM,On time,On time,1h 26m,1,19,2,A33,D4,Arrived
 Sydney (SYD),Queenstown (ZQN),2025-09-10,Jetstar Airways,JQ221,VH-VFP,Airbus A320 (sharklets),6:15 AM AEST,6:08 AM AEST,11:10 AM NZST,10:48 AM NZST,On time,On time,2h 40m,1,51,-,-,-,Arrived
 Queenstown (ZQN),Sydney (SYD),2025-09-24,Jetstar Airways,JQ224,VH-VFO,Airbus A320 (sharklets),8:50PM NZST,9:42PM NZST,10:05PM AEST,10:57 PM AEST,52 mins,52 mins,3h 15m,-,7,1,63,9,Arrived
+Sydney (SYD),Hong Kong (HKG),2026-11-02,Cathay Pacific,CX138,B-HNR,Boeing 777-300ER,10:20PM AEDT,10:20PM AEDT,04:25AM HKT,04:20AM HKT,On time,5 mins early,9h,1,32,1,-,-,Arrived
+Hong Kong (HKG),Fukuoka (FUK),2026-11-09,HK Express,UO638,B-LEK,Airbus A321,12:55PM HKT,1:20PM HKT,5:00PM JST,5:19PM JST,25 mins,19 mins,2h 59m,1,-,2,-,-,Arrived
+Fukuoka (FUK),Hong Kong (HKG),2026-11-24,HK Express,UO639,B-LEE,Airbus A321,6:00PM JST,6:30PM JST,9:00PM HKT,9:06PM HKT,30 mins,6 mins,3h 36m,2,-,1,-,-,Arrived
+Hong Kong (HKG),Sydney (SYD),2026-11-25,Cathay Pacific,CX161,B-LRU,Airbus A350-900,9:25PM HKT,9:46PM HKT,9:35AM AEST,9:19AM AEST,21 mins,16 mins early,8h 32m,1,-,1,-,-,Arrived

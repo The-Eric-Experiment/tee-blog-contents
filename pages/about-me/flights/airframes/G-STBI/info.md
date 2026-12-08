@@ -24,6 +24,7 @@ operator-history:
 
 title: (G-STBI) Boeing 777-300ER
 
+- [London Heathrow (LHR / EGLL), 7 Mar 2015, Copyright Ronald Vermeulen, www.planespotters.net](/contents/pages/about-me/flights/airframes/G-STBI/G-STBI-7-Mar-2015.jpg)
 - [Shanghai Pudong (PVG / ZSPD), 3 Oct 2015, Copyright CASSPI, www.planespotters.net](/contents/pages/about-me/flights/airframes/G-STBI/G-STBI-3-Oct-2015.jpg)
 
 [/gallery]

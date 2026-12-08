@@ -17,6 +17,154 @@ $$ content $$
 
 <table border="0" cellpadding="4" cellspacing="2" width="700">
   <tr>
+    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Eurowings</td>
+    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />EW9773</td>
+    <td bgcolor="#777777">Prague (PRG) <img src="/contents/public/arrow.gif" alt="to"> Dusseldorf (DUS)</td>
+    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />15 Sep 2018</td>
+    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />1h 7m</td>
+  </tr>
+</table>
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Aircraft:</b></font><br />(D-AEWU) Airbus A320-214(WL)
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Engines:</b></font><br />2x CFMI CFM56-5B4/3
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Status:</b></font><br />Active
+    </td>
+  </tr>
+</table>
+
+[gallery]
+
+title: (D-AEWU) Airbus A320-214(WL)
+
+- [Dusseldorf Rhein-Ruhr (WL), 25 Aug 2018, Copyright BjörnD, www.planespotters.net](/contents/pages/about-me/flights/airframes/D-AEWU/D-AEWU-25-Aug-2018.jpg)
+
+[/gallery]
+
+
+
+<br />
+<hr />
+<br />
+
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Ryanair</td>
+    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />FR1145</td>
+    <td bgcolor="#777777">Manchester (MAN) <img src="/contents/public/arrow.gif" alt="to"> Schonefeld (SXF)</td>
+    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />11 Sep 2018</td>
+    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />1h 55m</td>
+  </tr>
+</table>
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Aircraft:</b></font><br />(EI-EFY) Boeing 737-8AS(WL)
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Engines:</b></font><br />2x CFMI CFM56-7B26
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Status:</b></font><br />Active
+    </td>
+  </tr>
+</table>
+
+[gallery]
+
+title: (EI-EFY) Boeing 737-8AS(WL)
+
+- [Eindhoven (WL), 21 Sep 2019, Copyright Kris Van Craenenbroeck, www.planespotters.net](/contents/pages/about-me/flights/airframes/EI-EFY/EI-EFY-21-Sep-2019.jpg)
+
+[/gallery]
+
+
+
+<br />
+<hr />
+<br />
+
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Qantas</td>
+    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />QF1</td>
+    <td bgcolor="#777777">Singapore (SIN) <img src="/contents/public/arrow.gif" alt="to"> London (LHR)</td>
+    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />5 Sep 2018</td>
+    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />13h 34m</td>
+  </tr>
+</table>
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Aircraft:</b></font><br />David Warren (VH-OQI) Airbus A380-842
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Engines:</b></font><br />4x RR Trent 972-84
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Status:</b></font><br />Active
+    </td>
+  </tr>
+</table>
+
+[gallery]
+
+title: (VH-OQI) Airbus A380-842
+
+- [Sydney Kingsford Smith (SYD / YSSY), 10 Sep 2018, Copyright Wolfgang Kaiser, www.planespotters.net](/contents/pages/about-me/flights/airframes/VH-OQI/VH-OQI-10-Sep-2018.jpg)
+
+[/gallery]
+
+
+
+<br />
+<hr />
+<br />
+
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Qantas</td>
+    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />QF1</td>
+    <td bgcolor="#777777">Sydney (SYD) <img src="/contents/public/arrow.gif" alt="to"> Singapore (SIN)</td>
+    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />5 Sep 2018</td>
+    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />8h 21m</td>
+  </tr>
+</table>
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Aircraft:</b></font><br />David Warren (VH-OQI) Airbus A380-842
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Engines:</b></font><br />4x RR Trent 972-84
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Status:</b></font><br />Active
+    </td>
+  </tr>
+</table>
+
+[gallery]
+
+title: (VH-OQI) Airbus A380-842
+
+- [Sydney Kingsford Smith (SYD / YSSY), 10 Sep 2018, Copyright Wolfgang Kaiser, www.planespotters.net](/contents/pages/about-me/flights/airframes/VH-OQI/VH-OQI-10-Sep-2018.jpg)
+
+[/gallery]
+
+
+
+<br />
+<hr />
+<br />
+
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
     <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Virgin Australia</td>
     <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />VA1520</td>
     <td bgcolor="#777777">Townsville (TSV) <img src="/contents/public/arrow.gif" alt="to"> Sydney (SYD)</td>
@@ -614,164 +762,6 @@ title: New Zealand Trip (JQ223, 17 Jul 2017)
 - [](/contents/pages/about-me/flights/2017-07-17_SYD_ZQN_JQ223/image1.jpg)
 - [](/contents/pages/about-me/flights/2017-07-17_SYD_ZQN_JQ223/image2.jpg)
 - [](/contents/pages/about-me/flights/2017-07-17_SYD_ZQN_JQ223/image3.jpg)
-
-[/gallery]
-
-<br />
-<hr />
-<br />
-
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Jetstar Airways</td>
-    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />JQ610</td>
-    <td bgcolor="#777777">Avalon (AVV) <img src="/contents/public/arrow.gif" alt="to"> Sydney (SYD)</td>
-    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />22 Aug 2016</td>
-    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />1h 16m</td>
-  </tr>
-</table>
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Aircraft:</b></font><br />(VH-VQQ) Airbus A320-232
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Engines:</b></font><br />2x IAE V2527-A5
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Status:</b></font><br />Active
-    </td>
-  </tr>
-</table>
-
-[gallery]
-
-title: (VH-VQQ) Airbus A320-232
-
-- [Sydney Kingsford Smith (SYD / YSSY), 8 Mar 2015, Copyright Victor Pody, www.planespotters.net](/contents/pages/about-me/flights/airframes/VH-VQQ/VH-VQQ-8-Mar-2015.jpg)
-
-[/gallery]
-
-
-
-<br />
-<hr />
-<br />
-
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Jetstar Airways</td>
-    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />JQ607</td>
-    <td bgcolor="#777777">Sydney (SYD) <img src="/contents/public/arrow.gif" alt="to"> Avalon (AVV)</td>
-    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />20 Aug 2016</td>
-    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />1h 34m</td>
-  </tr>
-</table>
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Aircraft:</b></font><br />(VH-VQQ) Airbus A320-232
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Engines:</b></font><br />2x IAE V2527-A5
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Status:</b></font><br />Active
-    </td>
-  </tr>
-</table>
-
-[gallery]
-
-title: (VH-VQQ) Airbus A320-232
-
-- [Sydney Kingsford Smith (SYD / YSSY), 8 Mar 2015, Copyright Victor Pody, www.planespotters.net](/contents/pages/about-me/flights/airframes/VH-VQQ/VH-VQQ-8-Mar-2015.jpg)
-
-[/gallery]
-
-
-
-<br />
-<hr />
-<br />
-
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Qantas</td>
-    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />QF28</td>
-    <td bgcolor="#777777">Santiago (SCL) <img src="/contents/public/arrow.gif" alt="to"> Sydney (SYD)</td>
-    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />20 Nov 2015</td>
-    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />14h 15m</td>
-  </tr>
-</table>
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Aircraft:</b></font><br />(VH-OEB) Boeing 747-400
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Engines:</b></font><br />4x GE
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Status:</b></font><br />Broken up Jul 2020 at TUP
-    </td>
-  </tr>
-</table>
-
-[gallery]
-
-title: (VH-OEB) Boeing 747-400
-
-- [Sydney Kingsford Smith (SYD / YSSY), 22 Jul 2016, Copyright Henry Chow, www.planespotters.net](/contents/pages/about-me/flights/airframes/VH-OEB/VH-OEB-22-Jul-2016.jpg)
-- [Tupelo, Mississipi, Copyright Ryan Patterson, thepointsguy.com/news/qantas-747-after-retirement](/contents/pages/about-me/flights/airframes/VH-OEB/Tupelo-Airplane-Recycling_Ryan-Patterson-10.jpg)
-- [Tupelo, Mississipi, Copyright Ryan Patterson, thepointsguy.com/news/qantas-747-after-retirement](/contents/pages/about-me/flights/airframes/VH-OEB/Tupelo-Airplane-Recycling_Ryan-Patterson-2.jpg)
-
-[/gallery]
-
-
-
-### Field notes
-
-My first and probably last time flying on a Boeing 747, one of the most iconic airplanes in history, and I didn&#39;t take a single picture or video. That&#39;s a big regret, especially if you consider that this aircraft has been retired and disassembled.
-
-<br />
-<hr />
-<br />
-
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />LATAM Airlines Brasil</td>
-    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />JJ8020</td>
-    <td bgcolor="#777777">Rio de Janeiro (GIG) <img src="/contents/public/arrow.gif" alt="to"> Santiago (SCL)</td>
-    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />20 Nov 2015</td>
-    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />5h 23m</td>
-  </tr>
-</table>
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Aircraft:</b></font><br />Airbus A320
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Engines:</b></font><br />-
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Status:</b></font><br />-
-    </td>
-  </tr>
-</table>
-
-
-
-### Field notes
-
-[gallery]
-
-title: My fist time flying on a Brazilian airline (JJ8020, 20 Nov 2015)
-
-- [](/contents/pages/about-me/flights/2015-11-20_GIG_SCL_JJ8020/image1.jpg)
-- [](/contents/pages/about-me/flights/2015-11-20_GIG_SCL_JJ8020/image2.jpg)
-- [](/contents/pages/about-me/flights/2015-11-20_GIG_SCL_JJ8020/image3.jpg)
 
 [/gallery]
 

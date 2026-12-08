@@ -17,6 +17,179 @@ $$ content $$
 
 <table border="0" cellpadding="4" cellspacing="2" width="700">
   <tr>
+    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Jetstar Japan</td>
+    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />GK336</td>
+    <td bgcolor="#777777">Naha (OKA) <img src="/contents/public/arrow.gif" alt="to"> Tokyo (NRT)</td>
+    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />30 Jun 2024</td>
+    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />2h 31m</td>
+  </tr>
+</table>
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Aircraft:</b></font><br />(JA27LR) Airbus A321-251NX
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Engines:</b></font><br />2x CFMI LEAP-1A32
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Status:</b></font><br />Active
+    </td>
+  </tr>
+</table>
+
+[gallery]
+
+title: (JA27LR) Airbus A321-251NX
+
+- [Tokyo Narita (NRT / RJAA), 19 Jun 2024, Copyright RK, www.planespotters.net](/contents/pages/about-me/flights/airframes/JA27LR/JA27LR-19-Jun-2024.jpg)
+
+[/gallery]
+
+
+
+<br />
+<hr />
+<br />
+
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Jetstar Japan</td>
+    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />GK335</td>
+    <td bgcolor="#777777">Tokyo (NRT) <img src="/contents/public/arrow.gif" alt="to"> Naha (OKA)</td>
+    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />27 Jun 2024</td>
+    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />3h 8m</td>
+  </tr>
+</table>
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Aircraft:</b></font><br />(JA26LR) Airbus A321-251NX
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Engines:</b></font><br />2x CFMI LEAP-1A32
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Status:</b></font><br />Active
+    </td>
+  </tr>
+</table>
+
+[gallery]
+
+title: (JA26LR) Airbus A321-251NX
+
+- [Tokyo Narita (NRT / RJAA), 19 Jun 2024, Copyright RK, www.planespotters.net](/contents/pages/about-me/flights/airframes/JA26LR/JA26LR-19-Jun-2024.jpg)
+
+[/gallery]
+
+
+
+<br />
+<hr />
+<br />
+
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Jetstar Airways</td>
+    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />JQ9</td>
+    <td bgcolor="#777777">Brisbane (BNE) <img src="/contents/public/arrow.gif" alt="to"> Tokyo (NRT)</td>
+    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />1 Jun 2024</td>
+    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />8h 41m</td>
+  </tr>
+</table>
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Aircraft:</b></font><br />(VH-VKE) Boeing 787-8 Dreamliner
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Engines:</b></font><br />2x GEnx-1B64
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Status:</b></font><br />Active
+    </td>
+  </tr>
+</table>
+
+[gallery]
+
+title: (VH-VKE) Boeing 787-8 Dreamliner
+
+- [Sydney Kingsford Smith (SYD / YSSY), 22 Aug 2024, Copyright PAIYUAN_PENG_1997, www.planespotters.net](/contents/pages/about-me/flights/airframes/VH-VKE/VH-VKE-22-Aug-2024.jpg)
+
+[/gallery]
+
+
+
+### Field notes
+
+[gallery]
+
+title: Trip to Japan (JQ9, 01 Jun 2024)
+
+- [](/contents/pages/about-me/flights/2024-06-01_BNE_NRT_JQ9/image1.jpg)
+- [](/contents/pages/about-me/flights/2024-06-01_BNE_NRT_JQ9/image2.jpg)
+- [](/contents/pages/about-me/flights/2024-06-01_BNE_NRT_JQ9/image3.jpg)
+
+[/gallery]
+
+I think these images have a filter or something.
+
+<br />
+<hr />
+<br />
+
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Jetstar Airways</td>
+    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />JQ810</td>
+    <td bgcolor="#777777">Sydney (SYD) <img src="/contents/public/arrow.gif" alt="to"> Brisbane (BNE)</td>
+    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />1 Jun 2024</td>
+    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />1h 28m</td>
+  </tr>
+</table>
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Aircraft:</b></font><br />(VH-VWN) Airbus A321-231(WL)
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Engines:</b></font><br />2x IAE V2533-A5
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Status:</b></font><br />Active
+    </td>
+  </tr>
+</table>
+
+[gallery]
+
+title: (VH-VWN) Airbus A321-231(WL)
+
+- [Adelaide International (WL), 11 Mar 2018, Copyright Andrew Lesty, www.planespotters.net](/contents/pages/about-me/flights/airframes/VH-VWN/VH-VWN-11-Mar-2018.jpg)
+- [Sydney Kingsford Smith (WL), 10 Jul 2024, Copyright Finn McGuire, www.planespotters.net](/contents/pages/about-me/flights/airframes/VH-VWN/VH-VWN-10-Jul-2024.jpg)
+
+[/gallery]
+
+
+
+### Field notes
+
+[gallery]
+
+title: Trip to Japan (JQ810, 01 Jun 2024)
+
+- [](/contents/pages/about-me/flights/2024-06-01_SYD_BNE_JQ810/image1.jpg)
+
+[/gallery]
+
+<br />
+<hr />
+<br />
+
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
     <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Jetstar Airways</td>
     <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />JQ38</td>
     <td bgcolor="#777777">Denpasar (DPS) <img src="/contents/public/arrow.gif" alt="to"> Sydney (SYD)</td>
@@ -694,165 +867,6 @@ title: Visiting Brazil after 7 years (G31098, 11 06 2022)
 - [](/contents/pages/about-me/flights/2022-06-11_GRU_GIG_G31098/image2.jpg)
 
 [/gallery]
-
-<br />
-<hr />
-<br />
-
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Qatar Airways</td>
-    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />QR773</td>
-    <td bgcolor="#777777">Doha (DOH) <img src="/contents/public/arrow.gif" alt="to"> Sao Paulo (GRU)</td>
-    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />10 Jun 2022</td>
-    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />14h 11m</td>
-  </tr>
-</table>
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Aircraft:</b></font><br />(A7-BEQ) Boeing 777-3DZER
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Engines:</b></font><br />2x GE GE90-115B
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Status:</b></font><br />Active
-    </td>
-  </tr>
-</table>
-
-[gallery]
-
-title: (A7-BEQ) Boeing 777-3DZER
-
-- [Frankfurt Rhein-Main (FRA / EDDF), 24 May 2022, Copyright Richard Toft, www.planespotters.net](/contents/pages/about-me/flights/airframes/A7-BEQ/A7-BEQ-24-May-2022.jpg)
-
-[/gallery]
-
-
-
-<br />
-<hr />
-<br />
-
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Qatar Airways</td>
-    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />QR909</td>
-    <td bgcolor="#777777">Sydney (SYD) <img src="/contents/public/arrow.gif" alt="to"> Doha (DOH)</td>
-    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />9 Jun 2022</td>
-    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />15h 11m</td>
-  </tr>
-</table>
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Aircraft:</b></font><br />(A7-APJ) Airbus A380-861
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Engines:</b></font><br />4x GP7270E
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Status:</b></font><br />Active
-    </td>
-  </tr>
-</table>
-
-[gallery]
-
-title: (A7-APJ) Airbus A380-861
-
-- [Bangkok Suvarnabhumi (BKK / VTBS), 24 Jul 2022, Copyright Omid83, www.planespotters.net](/contents/pages/about-me/flights/airframes/A7-APJ/A7-APJ-24-Jul-2022.jpg)
-
-[/gallery]
-
-
-
-<br />
-<hr />
-<br />
-
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />China Airlines</td>
-    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />CI55</td>
-    <td bgcolor="#777777">Taipei (TPE) <img src="/contents/public/arrow.gif" alt="to"> Sydney (SYD)</td>
-    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />3 Jan 2020</td>
-    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />9h 30m</td>
-  </tr>
-</table>
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Aircraft:</b></font><br />(B-18901) Airbus A350-941
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Engines:</b></font><br />2x RR Trent XWB-84
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Status:</b></font><br />Active
-    </td>
-  </tr>
-</table>
-
-[gallery]
-
-title: (B-18901) Airbus A350-941
-
-- [Tokyo Narita (NRT / RJAA), 6 Jan 2020, Copyright Māuruuru, www.planespotters.net](/contents/pages/about-me/flights/airframes/B-18901/B-18901-6-Jan-2020.jpg)
-
-[/gallery]
-
-
-
-### Field notes
-
-[gallery]
-
-title: Returning from our Germany Trip (CI55, 03 Jan 2020)
-
-- [](/contents/pages/about-me/flights/2020-01-03_TPE_SYD_CI55/image1.jpg)
-- [](/contents/pages/about-me/flights/2020-01-03_TPE_SYD_CI55/image2.jpg)
-
-[/gallery]
-
-<br />
-<hr />
-<br />
-
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />China Airlines</td>
-    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />CI62</td>
-    <td bgcolor="#777777">Frankfurt (FRA) <img src="/contents/public/arrow.gif" alt="to"> Taipei (TPE)</td>
-    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />2 Jan 2020</td>
-    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />12h 45m</td>
-  </tr>
-</table>
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Aircraft:</b></font><br />(B-18907) Airbus A350-941
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Engines:</b></font><br />2x RR Trent XWB-84
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Status:</b></font><br />Active
-    </td>
-  </tr>
-</table>
-
-[gallery]
-
-title: (B-18907) Airbus A350-941
-
-- [Hong Kong Chek Lap Kok (HKG / VHHH), 4 Jan 2020, Copyright Colin Law, www.planespotters.net](/contents/pages/about-me/flights/airframes/B-18907/B-18907-4-Jan-2020.jpg)
-
-[/gallery]
-
-
 
 <br />
 <hr />

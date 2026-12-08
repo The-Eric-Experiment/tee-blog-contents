@@ -17,6 +17,165 @@ $$ content $$
 
 <table border="0" cellpadding="4" cellspacing="2" width="700">
   <tr>
+    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Qatar Airways</td>
+    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />QR773</td>
+    <td bgcolor="#777777">Doha (DOH) <img src="/contents/public/arrow.gif" alt="to"> Sao Paulo (GRU)</td>
+    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />10 Jun 2022</td>
+    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />14h 11m</td>
+  </tr>
+</table>
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Aircraft:</b></font><br />(A7-BEQ) Boeing 777-3DZER
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Engines:</b></font><br />2x GE GE90-115B
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Status:</b></font><br />Active
+    </td>
+  </tr>
+</table>
+
+[gallery]
+
+title: (A7-BEQ) Boeing 777-3DZER
+
+- [Frankfurt Rhein-Main (FRA / EDDF), 24 May 2022, Copyright Richard Toft, www.planespotters.net](/contents/pages/about-me/flights/airframes/A7-BEQ/A7-BEQ-24-May-2022.jpg)
+
+[/gallery]
+
+
+
+<br />
+<hr />
+<br />
+
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Qatar Airways</td>
+    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />QR909</td>
+    <td bgcolor="#777777">Sydney (SYD) <img src="/contents/public/arrow.gif" alt="to"> Doha (DOH)</td>
+    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />9 Jun 2022</td>
+    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />15h 11m</td>
+  </tr>
+</table>
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Aircraft:</b></font><br />(A7-APJ) Airbus A380-861
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Engines:</b></font><br />4x GP7270E
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Status:</b></font><br />Active
+    </td>
+  </tr>
+</table>
+
+[gallery]
+
+title: (A7-APJ) Airbus A380-861
+
+- [Bangkok Suvarnabhumi (BKK / VTBS), 24 Jul 2022, Copyright Omid83, www.planespotters.net](/contents/pages/about-me/flights/airframes/A7-APJ/A7-APJ-24-Jul-2022.jpg)
+
+[/gallery]
+
+
+
+<br />
+<hr />
+<br />
+
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />China Airlines</td>
+    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />CI55</td>
+    <td bgcolor="#777777">Taipei (TPE) <img src="/contents/public/arrow.gif" alt="to"> Sydney (SYD)</td>
+    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />3 Jan 2020</td>
+    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />9h 30m</td>
+  </tr>
+</table>
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Aircraft:</b></font><br />(B-18901) Airbus A350-941
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Engines:</b></font><br />2x RR Trent XWB-84
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Status:</b></font><br />Active
+    </td>
+  </tr>
+</table>
+
+[gallery]
+
+title: (B-18901) Airbus A350-941
+
+- [Tokyo Narita (NRT / RJAA), 6 Jan 2020, Copyright Māuruuru, www.planespotters.net](/contents/pages/about-me/flights/airframes/B-18901/B-18901-6-Jan-2020.jpg)
+
+[/gallery]
+
+
+
+### Field notes
+
+[gallery]
+
+title: Returning from our Germany Trip (CI55, 03 Jan 2020)
+
+- [](/contents/pages/about-me/flights/2020-01-03_TPE_SYD_CI55/image1.jpg)
+- [](/contents/pages/about-me/flights/2020-01-03_TPE_SYD_CI55/image2.jpg)
+
+[/gallery]
+
+<br />
+<hr />
+<br />
+
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />China Airlines</td>
+    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />CI62</td>
+    <td bgcolor="#777777">Frankfurt (FRA) <img src="/contents/public/arrow.gif" alt="to"> Taipei (TPE)</td>
+    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />2 Jan 2020</td>
+    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />12h 45m</td>
+  </tr>
+</table>
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Aircraft:</b></font><br />(B-18907) Airbus A350-941
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Engines:</b></font><br />2x RR Trent XWB-84
+    </td>
+    <td bgcolor="#777777">
+      <font size="-1"><b>Status:</b></font><br />Active
+    </td>
+  </tr>
+</table>
+
+[gallery]
+
+title: (B-18907) Airbus A350-941
+
+- [Hong Kong Chek Lap Kok (HKG / VHHH), 4 Jan 2020, Copyright Colin Law, www.planespotters.net](/contents/pages/about-me/flights/airframes/B-18907/B-18907-4-Jan-2020.jpg)
+
+[/gallery]
+
+
+
+<br />
+<hr />
+<br />
+
+<table border="0" cellpadding="4" cellspacing="2" width="700">
+  <tr>
     <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />China Airlines</td>
     <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />CI61</td>
     <td bgcolor="#777777">Taipei (TPE) <img src="/contents/public/arrow.gif" alt="to"> Frankfurt (FRA)</td>
@@ -624,154 +783,6 @@ title: (9H-QBA) Boeing 737-8AS(WL)
 title: (SP-RKI) Boeing 737-8AS(WL)
 
 - [Hamburg Fuhlsbuettel (WL), 5 May 2018, Copyright Yardel Koschek, www.planespotters.net](/contents/pages/about-me/flights/airframes/EI-FZK/EI-FZK-05-May-2018.jpg)
-
-[/gallery]
-
-
-
-<br />
-<hr />
-<br />
-
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Eurowings</td>
-    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />EW9773</td>
-    <td bgcolor="#777777">Prague (PRG) <img src="/contents/public/arrow.gif" alt="to"> Dusseldorf (DUS)</td>
-    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />15 Sep 2018</td>
-    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />1h 7m</td>
-  </tr>
-</table>
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Aircraft:</b></font><br />(D-AEWU) Airbus A320-214(WL)
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Engines:</b></font><br />2x CFMI CFM56-5B4/3
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Status:</b></font><br />Active
-    </td>
-  </tr>
-</table>
-
-[gallery]
-
-title: (D-AEWU) Airbus A320-214(WL)
-
-- [Dusseldorf Rhein-Ruhr (WL), 25 Aug 2018, Copyright BjörnD, www.planespotters.net](/contents/pages/about-me/flights/airframes/D-AEWU/D-AEWU-25-Aug-2018.jpg)
-
-[/gallery]
-
-
-
-<br />
-<hr />
-<br />
-
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Ryanair</td>
-    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />FR1145</td>
-    <td bgcolor="#777777">Manchester (MAN) <img src="/contents/public/arrow.gif" alt="to"> Schonefeld (SXF)</td>
-    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />11 Sep 2018</td>
-    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />1h 55m</td>
-  </tr>
-</table>
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Aircraft:</b></font><br />(EI-EFY) Boeing 737-8AS(WL)
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Engines:</b></font><br />2x CFMI CFM56-7B26
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Status:</b></font><br />Active
-    </td>
-  </tr>
-</table>
-
-[gallery]
-
-title: (EI-EFY) Boeing 737-8AS(WL)
-
-- [Eindhoven (WL), 21 Sep 2019, Copyright Kris Van Craenenbroeck, www.planespotters.net](/contents/pages/about-me/flights/airframes/EI-EFY/EI-EFY-21-Sep-2019.jpg)
-
-[/gallery]
-
-
-
-<br />
-<hr />
-<br />
-
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Qantas</td>
-    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />QF1</td>
-    <td bgcolor="#777777">Singapore (SIN) <img src="/contents/public/arrow.gif" alt="to"> London (LHR)</td>
-    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />5 Sep 2018</td>
-    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />13h 34m</td>
-  </tr>
-</table>
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Aircraft:</b></font><br />David Warren (VH-OQI) Airbus A380-842
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Engines:</b></font><br />4x RR Trent 972-84
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Status:</b></font><br />Active
-    </td>
-  </tr>
-</table>
-
-[gallery]
-
-title: (VH-OQI) Airbus A380-842
-
-- [Sydney Kingsford Smith (SYD / YSSY), 10 Sep 2018, Copyright Wolfgang Kaiser, www.planespotters.net](/contents/pages/about-me/flights/airframes/VH-OQI/VH-OQI-10-Sep-2018.jpg)
-
-[/gallery]
-
-
-
-<br />
-<hr />
-<br />
-
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777"><font size="-1"><b>Airline:</b></font><br />Qantas</td>
-    <td bgcolor="#777777"><font size="-1"><b>Flight:</b></font><br />QF1</td>
-    <td bgcolor="#777777">Sydney (SYD) <img src="/contents/public/arrow.gif" alt="to"> Singapore (SIN)</td>
-    <td bgcolor="#777777"><font size="-1"><b>Date:</b></font><br />5 Sep 2018</td>
-    <td bgcolor="#777777"><font size="-1"><b>Duration:</b></font><br />8h 21m</td>
-  </tr>
-</table>
-<table border="0" cellpadding="4" cellspacing="2" width="700">
-  <tr>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Aircraft:</b></font><br />David Warren (VH-OQI) Airbus A380-842
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Engines:</b></font><br />4x RR Trent 972-84
-    </td>
-    <td bgcolor="#777777">
-      <font size="-1"><b>Status:</b></font><br />Active
-    </td>
-  </tr>
-</table>
-
-[gallery]
-
-title: (VH-OQI) Airbus A380-842
-
-- [Sydney Kingsford Smith (SYD / YSSY), 10 Sep 2018, Copyright Wolfgang Kaiser, www.planespotters.net](/contents/pages/about-me/flights/airframes/VH-OQI/VH-OQI-10-Sep-2018.jpg)
 
 [/gallery]
 

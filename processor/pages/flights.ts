@@ -20,7 +20,7 @@ const AIRFRAMES_DIR = path.join(
   __dirname,
   "../../pages/about-me/flights/airframes",
 );
-const FLIGHTS_DIR = path.join(__dirname, "../../pages/about-me/flights");
+export const FLIGHTS_DIR = path.join(__dirname, "../../pages/about-me/flights");
 const OUTPUT_DIR = path.join(__dirname, "../../pages/about-me");
 const TEMPLATES_DIR = path.join(
   __dirname,
@@ -52,7 +52,7 @@ type FlightsCsvRow = {
   Status: string;
 };
 
-type FlightsJsonRow = {
+export type FlightsJsonRow = {
   airline: string;
   from: string;
   to: string;
@@ -263,9 +263,6 @@ function loadAirframeInfo(tailNumber: string | null): {
   info: AirframeInfo | null;
   md: string;
 } {
-  if (tailNumber === "VH-SKR") {
-    debugger; //
-  }
   if (!tailNumber || tailNumber === "-") {
     return { info: null, md: "" };
   }
@@ -319,16 +316,28 @@ function loadFlightContent(flightKey: string): string | null {
 }
 
 /**
- * Build enriched flights with flight markdown first, then airframe markdown.
+ * Assign a stable flight key to every row, in CSV order.
+ * Rows that share date/from/to/flight number get a _2, _3, ... suffix.
  */
-function buildEnrichedFlights(flights: FlightsJsonRow[]): FlightOutput[] {
+export function assignFlightKeys(flights: FlightsJsonRow[]): string[] {
   const keyCount = new Map<string, number>();
 
   return flights.map((flight) => {
     const baseKey = getFlightKeyBase(flight);
     const count = (keyCount.get(baseKey) ?? 0) + 1;
     keyCount.set(baseKey, count);
-    const flightKey = count === 1 ? baseKey : `${baseKey}_${count}`;
+    return count === 1 ? baseKey : `${baseKey}_${count}`;
+  });
+}
+
+/**
+ * Build enriched flights with flight markdown first, then airframe markdown.
+ */
+function buildEnrichedFlights(flights: FlightsJsonRow[]): FlightOutput[] {
+  const flightKeys = assignFlightKeys(flights);
+
+  return flights.map((flight, index) => {
+    const flightKey = flightKeys[index];
 
     const flightDate = parseDate(flight.date);
     const formattedDate = formatDate(flightDate);
@@ -428,7 +437,7 @@ function findMatchingOperatorHistory(
 /**
  * Read flights from CSV
  */
-async function getFlights(): Promise<FlightsJsonRow[]> {
+export async function getFlights(): Promise<FlightsJsonRow[]> {
   return new Promise((resolve, reject) => {
     const rows: FlightsJsonRow[] = [];
 

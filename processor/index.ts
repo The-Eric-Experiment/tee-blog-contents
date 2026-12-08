@@ -45,7 +45,7 @@ const publicDir = path.join(currentDir, config.publicFolder);
 let destDir = path.join(currentDir, ".temp/");
 
 if (args.dest) {
-  destDir = path.join(currentDir, args.dest);
+  destDir = path.resolve(currentDir, args.dest);
 }
 
 async function processImage(data: Buffer, res: ImageResolution) {
